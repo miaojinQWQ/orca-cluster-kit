@@ -1,0 +1,39 @@
+# Python artifacts
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.eggs/
+dist/
+build/
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+.venv/
+venv/
+
+# ORCA & quantum chemistry heavy/scratch files
+*.gbw
+*.tmp
+*.ges
+*.densities
+*.densitiesinfo
+*.scfp
+*.scfr
+*.opt
+*.trj
+*.cube
+*.cub
+*.out
+*.property.txt
+*.molden.input
+*.engrad
+*.hess
+*.cpcm
+*.cpcm_corr
+
+# OS / Editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

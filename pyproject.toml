@@ -1,0 +1,43 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "orca-cluster-kit"
+version = "0.1.0"
+description = "Practical CLI toolkit for ORCA 6 finite-cluster DFT workflows: H-capping, geometry/H2 audit, log monitoring, trajectory restart, Hirshfeld, cube & PDOS tools."
+readme = "README.md"
+license = { file = "LICENSE" }
+requires-python = ">=3.10"
+authors = [
+  { name = "miaojinQWQ", email = "285439609+miaojinQWQ@users.noreply.github.com" },
+]
+keywords = ["orca", "dft", "computational-chemistry", "quantum-chemistry", "cluster", "cli"]
+classifiers = [
+  "Development Status :: 4 - Beta",
+  "Intended Audience :: Science/Research",
+  "License :: OSI Approved :: MIT License",
+  "Programming Language :: Python :: 3",
+  "Programming Language :: Python :: 3.10",
+  "Programming Language :: Python :: 3.11",
+  "Programming Language :: Python :: 3.12",
+  "Topic :: Scientific/Engineering :: Chemistry",
+]
+dependencies = []
+
+[project.optional-dependencies]
+analysis = ["numpy>=1.24"]
+dev = ["pytest>=8.0"]
+
+[project.scripts]
+orca-kit = "orca_cluster_kit.cli:main"
+
+[project.urls]
+Homepage = "https://github.com/miaojinQWQ/orca-cluster-kit"
+Repository = "https://github.com/miaojinQWQ/orca-cluster-kit"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
